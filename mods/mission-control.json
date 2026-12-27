@@ -151,6 +151,29 @@
       "changelog": {
         "en": "**Floods show everywhere.** In much of the city the water vanished as soon as the camera came down to street level. Now it stays.\r\n\r\n**Cars float.** In a flood the vehicles around you rise with the water and ride the waves. When it drops, they're back on the street.\r\n\r\n**People drown.** Whoever is caught in the flood is swept off their feet and drowns if they stay in it. People on roofs and upper floors are safe.\r\n\r\n**Walk on Water works.** In 0.4.1 you got stuck. You can now walk, run and jump on the sea, also over waves.\r\n\r\n**Drive on Water is smoother.** Your car stands on the water, and you can get out and walk.\r\n\r\n**Body piercings** are now only in Tattoos, no longer in a row of their o"
       }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.5.1/NexusToolkit.asi",
+        "sha256": "e2241861f29bac241af3fedef1a64875a4c25678425e69b68c8432375ed08b8f",
+        "size": 2838528
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NexusToolkit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Kerosene's items and money work again.** Nexus Toolkit switched off Kerosene's Item Spawner and BuckMe options as the game started (\"the game's payment code isn't the expected one\"). It no longer touches that part of the game at the start.\r\n\r\nWardrobe Studio also switches off Kerosene's items and money. With it installed, use the Items page in Nexus Toolkit for items.\r\n\r\nSHA-256 of NexusToolkit-Setup.exe: c27cfd29895c8bbdb0666070a5e139886bf1f6b36e1a2ada16164dbd5b6e9715\r\n"
+      }
     }
   ]
 }

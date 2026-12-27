@@ -199,6 +199,33 @@
       "changelog": {
         "en": "Driving Overhaul 0.3.1\n\nFixes the load failure reported on older ViceHook builds.\n\nFixed\n- \"plugin DrivingOverhaul.asi did not load (Windows error 127): it needs unloadHandlerRegister\": the plugin imported that function (and showNotification) statically, so any ViceHook that predates those exports refused to load it. Both are now resolved by name at first use. On a loader without them the plugin still runs; it just skips the unload handler and prints notifications to ViceHook.log instead of the toast. Everything ViceHook added after 0.20 is resolved that way now (drawLine, drawPoly, drawTextFont, showNotification, unloadHandlerRegister, gameFieldGet), so the minimum is ViceHook 0.20.0 instea"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.4.0/DrivingOverhaul-v0.4.0.zip",
+        "sha256": "87e54e31214bb49f4ca836e4536d9ac09c80267ee7b92f4e1bfe0bed8e47d6f1",
+        "size": 3251199
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "dial_*.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Driving Overhaul 0.4.0\n\nThe hood camera grew a rear view, the clusters grew warning lamps, and the speedometer needles now point at the numbers they are printed next to.\n\nAdded\n- Rear view from the hood camera: hold RS (right stick click) and the camera moves to the car's rear lid and looks back; release it and it returns to the hood. A rear-engined car resolves its engine cover for the rear mount, just as the hood mount resolves the front lid those cars call a boot.\n- Free look from both views: push the right stick left or right to pan up to 60 degrees either side of centre, with a deadzone so a resting stick stays put.\n- Check-engine light on every HUD style. It lights amber when the engin"
+      }
     }
   ]
 }

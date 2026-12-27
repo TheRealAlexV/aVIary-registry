@@ -168,6 +168,33 @@
       "changelog": {
         "en": "**Your playlists, free or Premium.** Spotify Free and YouTube Free are picked in the game now: ready-made playlists, and any playlist by its link.\n\n**Nothing to keep open.** A small hidden player makes the sound and closes when you stop listening.\n\n**Automatic updates**, with a switch in Settings.\n\n**Spotify Premium is one row in Settings** and downloads its player for you.\n\n**Volume on the pad:** hold B and pull RT or LT in the panel."
       }
+    },
+    {
+      "version": "0.9.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.9.1/auxvi-0.9.1.zip",
+        "sha256": "2684625e28a9689c92fbeec36c2cd7f01dcddd49e81529f5461b817283b001a1",
+        "size": 1869507
+      },
+      "builds": {
+        "clancy": "untested",
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ],
+      "changelog": {
+        "en": "**Works on larp-more-better 0.9.0, and a fix for connecting Spotify Premium.** If you have 0.9.0 with automatic updates on, this version comes by itself.\n\n- When the login failed, the browser still said \"The car radio can read your Spotify library now\". It now waits until the login is really finished and says what came of it.\n- When it fails, the browser and the panel say what to do, for example to use the Spotify account that made the app.\n- A failed login no longer leaves a half-finished one behind.\n\n- The radio now follows the game's volume in Windows' volume mixer. Before, turning the game down there turned the music down twice, so it was much quieter than the rest of the game.\n- If the "
+      }
     }
   ]
 }

@@ -181,6 +181,30 @@
       "changelog": {
         "en": "**No more big frame drops on VISE while shooting and driving fast.**\r\n\r\n- With VISE, every shot that hit somebody new, a car or a wall took 50 to 110 ms, and so did a fast vehicle, several times a second. The mod asked for a list of all people each time, and VISE needs that long for one. Now it asks the game itself who was hit\r\n- In my test on VISE (12 people shot, the same scene), the average went from 42 back to 76 FPS, the same as without the mod\r\n- Nothing changes with the original ViceHook, which never had this problem\r\n\r\nThe wounds, limbs and settings themselves are the same as in 1.4.2. Thanks to Feng-hua-A for the detailed report. Tested on one PC (RX 9070 XT) with LarpMoreBetter 0.8"
       }
+    },
+    {
+      "version": "1.4.4",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore/releases/download/v1.4.4/EnhancedGore-1.4.4.zip",
+        "sha256": "062bf3db04d3954ea81d55a38ccbfbb5258f8ee15e3a496ddad412d0b487732e",
+        "size": 480522
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/EnhancedGore.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New: works on native versions of the game**\r\n\r\n- **Darner** (tested on 2026.12.26.01): everything works. Start the game twice: the first time you only get limbs and flesh, from the second start on bodies open too\r\n- **LarpMoreBetter 0.9.1**: works. Bodies only open if it is allowed to compile shaders while you play. Otherwise you get limbs and flesh\r\n- **Tequila native** (tested on 0.7.2): limbs and flesh only, no dents or open bodies\r\n\r\n**Fixed**\r\n\r\n- Limbs come off the moment they are hit, also on people who are moving\r\n- People who have been dead for more than 10 seconds can lose limbs too, and explosions tear limbs off dead bodies\r\n- Severed limbs can no longer be picked up and carried"
+      }
     }
   ]
 }

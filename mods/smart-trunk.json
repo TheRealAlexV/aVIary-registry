@@ -104,6 +104,29 @@
       "changelog": {
         "en": "First release.\n\nStand behind your car, press **A** (Cross), and the loot in the trunk is packed into as few bags as possible. The automatic mode is optional and off by default.\n\n**Requires** GTA VI 1.0.2.1 and [VISE](https://github.com/letilav0/VISE) (tested with 1.0.0).\n\n**Install:** drag `smart_trunk-1.0.0.zip` into VISE Manager, or extract it into the folder that holds VISE's `scripts` folder.\n\nSave your game before using it for the first time.\n"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/jnsdias/smart-trunk/releases/download/v1.1.1/smart_trunk-1.1.1.zip",
+        "sha256": "6cc2cebe8d55fd598574b1ea57f0455874f888dfc824230bbb08860375f45c52",
+        "size": 18752
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/smart_trunk.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Smart Trunk now works with LarpMoreBetter 0.9.\n\n- **Fixed:** LarpMoreBetter 0.9 changes the game's size in memory, and 1.1.0 did not recognise it. On Kerosene the prompt behind the car was missing, and on VISE you could have to get into your car first.\n\nNothing else changed. If you are on LarpMoreBetter 0.8 and 1.1.0 works for you, there is no need to update.\n\n### Downloads\nInstall only one of the two, on GTA VI 1.0.2.1. Save your game before using it for the first time.\n\n| File | For | Install |\n|---|---|---|\n| `smart_trunk-1.1.1.zip` | [VISE](https://github.com/letilav0/VISE) (tested with 1.0.0 and 1.1.0) | Extract into the folder that holds VISE's `scripts` folder and replace the old file"
+      }
     }
   ]
 }
